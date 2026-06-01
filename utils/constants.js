@@ -1,0 +1,3 @@
+const QUESTION_TIME_LIMIT_SECONDS = 90;
+
+module.exports = { QUESTION_TIME_LIMIT_SECONDS };

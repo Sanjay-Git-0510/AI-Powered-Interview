@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-slate-900/70 backdrop-blur-xl border border-slate-700/50 rounded-2xl shadow-xl;
+  }
+}
