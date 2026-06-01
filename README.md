@@ -1,5 +1,11 @@
 # AI-Powered Mock Interview Platform
 
+🔗 **GitHub Repository:**
+https://github.com/Sanjay-Git-0510/AI-Powered-Interview
+
+📹 **Project Demo Video:**
+https://drive.google.com/file/d/18VM__8Zn37YJIETuwtHpYOEs4DBECSNI/view?usp=sharing
+
 Stateful MERN mock interview simulator with adaptive difficulty, Gemini-powered evaluation, and a Tailwind React SPA. **No authentication** — loads directly into onboarding.
 
 ## Features
@@ -11,11 +17,6 @@ Stateful MERN mock interview simulator with adaptive difficulty, Gemini-powered 
 * 5-metric scoring: Accuracy, Clarity, Depth, Relevance, Time Efficiency
 * Early termination when 3 consecutive scores fall below 3/10
 * Final dashboard: readiness score (0–100), hiring badge, feedback blocks
-
-## Demo Video
-
-📹 **Project Demo Video:**
-https://drive.google.com/file/d/18VM__8Zn37YJIETuwtHpYOEs4DBECSNI/view?usp=sharing
 
 > **Note:** AI evaluation responses may take a few seconds to generate. The platform uses **Gemini 2.5 Flash**, a reasoning model that analyzes answers before producing detailed feedback and scoring. Response time may vary depending on answer length and API load.
 
